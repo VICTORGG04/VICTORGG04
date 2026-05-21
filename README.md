@@ -86,6 +86,62 @@ bundle exec ruby app.rb
 
 > **Perfis:** `admin` — acesso total | `operator` — consultas, movimentações e pedidos
 
+#### 📱 GerenciadorERP — App Android (Companion App)
+
+[![Kotlin](https://img.shields.io/badge/Kotlin-2.3.20-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Android](https://img.shields.io/badge/Android-SDK%2035-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
+[![AGP](https://img.shields.io/badge/AGP-8.9.2-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/build)
+
+APK Android que conecta ao servidor Ruby/Sinatra via **Wi-Fi local**, exibindo o ERP completo em WebView. Sem dependências no celular — toda a lógica, banco de dados e autenticação rodam no PC/servidor.
+
+```
+[Celular Android]  ←── Wi-Fi ───→  [PC da empresa]
+  APK (WebView)                    Ruby + Sinatra + PostgreSQL
+                                   porta: 4567
+```
+
+**Fluxo de uso:**
+1. Abertura → Splash screen (1.8 s)
+2. Primeira vez → Tela de configuração do IP do servidor
+3. Digite o IP **ou** use "Encontrar automaticamente"
+4. App conecta e exibe o ERP inteiro no WebView
+5. Nas próximas aberturas, vai direto para o sistema
+
+**Tecnologias:** Kotlin 2.3.20 · Android SDK 35 · AGP 8.9.2 · Gradle 8.11.1 · JDK 17
+
+**Estrutura:**
+```
+GerenciadorERP-Android/
+├── ui/
+│   ├── SplashActivity.kt     # Tela inicial (1.8s)
+│   ├── SetupActivity.kt      # Configuração do IP do servidor
+│   └── MainActivity.kt       # WebView principal + monitoramento de rede
+├── network/
+│   ├── NetworkChecker.kt     # Verifica Wi-Fi e alcançabilidade
+│   └── ServerScanner.kt      # Varre a rede para localizar o servidor
+└── utils/
+    └── PreferencesManager.kt # Salva IP/porta em SharedPreferences
+```
+
+**Como compilar:**
+```bash
+# APK de debug
+./gradlew assembleDebug
+
+# Instalar direto via USB
+./gradlew installDebug
+```
+
+**📸 Simulação em Tablet — Android 14 (API 34 · x86_64)**
+
+> Testado no emulador **Medium Tablet** via Android Studio.
+
+| Dashboard — Produtos | Pedidos de Venda | Relatórios |
+|:---:|:---:|:---:|
+| ![Dashboard](https://raw.githubusercontent.com/VICTORGG04/GerenciadorClaude/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_dashboard.png) | ![Pedidos](https://raw.githubusercontent.com/VICTORGG04/GerenciadorClaude/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_pedidos.png) | ![Relatórios](https://raw.githubusercontent.com/VICTORGG04/GerenciadorClaude/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_relatorios.png) |
+
+> ℹ️ O celular e o PC devem estar conectados ao **mesmo Wi-Fi**. Para trocar o servidor: Menu (⋮) → Trocar Servidor.
+
 ---
 
 ### 2. 🛠️ RB-GerenciadorEstoque — Sistema Desktop Ruby
