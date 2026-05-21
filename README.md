@@ -1,88 +1,335 @@
-# Perfil GitHub de Victor Marcial
+<div align="center">
 
-Bem-vindo(a)! 👋  
-Sou Victor Marcial, um desenvolvedor apaixonado por transformar ideias em soluções de software funcionais e eficientes. Minha paixão me leva a explorar profundamente a programação de sistemas e algoritmos com C/C++, além do desenvolvimento robusto com Python, C# e Ruby. Estou sempre em busca de novos desafios para aprimorar minhas habilidades e construir projetos impactantes.
+# 👋 Olá, eu sou Victor Marcial
 
----
+### Desenvolvedor apaixonado por transformar ideias em soluções de software funcionais e eficientes
 
-## 📚 Minha Stack de Tecnologias
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Marcial-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-marcial-7ab310373)
+[![Email](https://img.shields.io/badge/Email-Victor.marcial.124@ufrn.edu.br-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Victor.marcial.124@ufrn.edu.br)
+[![GitHub](https://img.shields.io/badge/GitHub-VICTORGG04-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VICTORGG04)
 
-- **C/C++ ⚙️**: Lógica de programação, algoritmos e aplicações performáticas de baixo nível.  
-- **Python 🐍**: Desenvolvimento de sistemas, automação e soluções backend (Flask).  
-- **C# 🖥️**: Criação de aplicações robustas e escaláveis.  
-- **Ruby 💎**: Desenvolvimento de aplicações desktop modernas e funcionais.  
-- **FXRuby 🎨**: Biblioteca gráfica para interfaces desktop em Ruby, usada no projeto de gerenciamento de estoque.  
-- **Flask 🌐**: Framework web leve e eficiente para Python.  
-- **SQLite 🗄️**: Banco de dados leve, integrado em projetos desktop e web.  
-- **Git & GitHub 🐙**: Controle de versão e colaboração em projetos.  
+</div>
 
 ---
 
-## 🎯 Portfólio de Projetos em Destaque
+## 🧑‍💻 Sobre Mim
 
-### 1. CAMPO_MINADO  
-**Descrição**: Implementação do clássico jogo Campo Minado, demonstrando habilidade em lógica de programação e desenvolvimento de jogos/aplicações de console.  
-**Tecnologias Utilizadas**: C/C++  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/CAMPO_MINADO)  
+Sou estudante do curso **Técnico de Internet das Coisas** na **Universidade Federal do Rio Grande do Norte (UFRN)**, com foco em programação de sistemas, desenvolvimento web e aplicações embarcadas. Minha trajetória combina projetos práticos de IoT, sistemas desktop e aplicações web, sempre buscando soluções eficientes, organizadas e de impacto real.
 
 ---
 
-### 2. PROJECT-SENSOR-BMP-180  
-**Descrição**: Projeto focado na interação com o sensor BMP-180, para coleta e processamento de dados de pressão e temperatura, indicado para sistemas embarcados ou IoT.  
-**Tecnologias Utilizadas**: C/C++  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/PROJECT-SENSOR-BMP-180)  
+## 📚 Stack de Tecnologias
+
+<div align="center">
+
+| Linguagem / Tecnologia | Uso Principal |
+|---|---|
+| ![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | Algoritmos, sistemas embarcados, IoT e jogos de terminal |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Automação, bots e backends com Flask |
+| ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) | Sistemas desktop (FXRuby) e web (Sinatra) |
+| ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) | Aplicações robustas e escaláveis |
+| ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Aplicações desktop com JavaFX |
+| ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | Banco de dados local embarcado |
+| ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | Banco de dados relacional em projetos web |
+| ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | Controle de versão e colaboração |
+
+</div>
 
 ---
 
-### 3. BotChatWhatsAppPizzaria  
-**Descrição**: Bot de atendimento para WhatsApp focado em uma pizzaria, demonstrando automação de conversas e interação com clientes.  
-**Tecnologias Utilizadas**: Python  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/BotChatWhatsAppPizzaria)  
+## 🎯 Portfólio de Projetos
 
 ---
 
-### 4. Sistema-de-Monitoramento-Vitais  
-**Descrição**: Sistema de monitoramento contínuo e remoto de sinais vitais, ideal para ambientes hospitalares, clínicas ou monitoramento domiciliar. O projeto destaca a capacidade de criar soluções de baixo custo e alta eficiência para o setor da saúde.  
-**Tecnologias Utilizadas**: C++, HTML  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/Sistema-de-Monitoramento-Vitais)  
+### 1. 🗄️ GerenciadorClaude — ERP Web de Estoque
+
+[![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+
+**Sistema web ERP completo** de gerenciamento de estoque desenvolvido em **Ruby + Sinatra + PostgreSQL**, com controle de produtos, categorias, movimentações, pedidos, relatórios e backups. Suporte a perfis de usuário (Administrador e Operador) e acesso via **Android (APK)** e **iPhone (PWA)**.
+
+**Funcionalidades principais:**
+
+| Módulo | Descrição |
+|---|---|
+| 🏠 Dashboard | Visão geral com totais de produtos e alertas de estoque baixo |
+| 📦 Produtos | CRUD completo com SKU, preço, custo, quantidade mínima e categoria |
+| ⇅ Movimentações | Registro de entradas e saídas com histórico completo |
+| 🛒 Pedidos | Criação e acompanhamento por status |
+| ⚡ Baixa Rápida | Saída de estoque sem necessidade de criar pedido |
+| 📊 Relatórios | Exportação de dados em múltiplos formatos |
+| 💾 Backups | Geração e download de backups do banco |
+| 👤 Usuários | Gerenciamento de usuários (somente Administrador) |
+| 📱 Mobile | App Android (APK WebView) + iPhone (PWA via Safari) |
+
+**Tecnologias:** Ruby 3.2.3 · Sinatra 4.x · Puma · PostgreSQL · BCrypt · Roo/Rubyzip · Nokogiri · Rack Protection
+
+**Estrutura:**
+```
+GerenciadorClaude/
+├── app.rb              # Ponto de entrada
+├── models/             # User, Category, Product, Movement, Order
+├── controllers/        # Auth, Dashboard, Products, Orders, Reports...
+├── views/              # ERB templates (layout, login, dashboard...)
+└── public/style.css    # Estilos globais
+```
+
+**Como executar:**
+```bash
+git clone https://github.com/VICTORGG04/GerenciadorClaude.git
+cd GerenciadorClaude
+bundle install
+bundle exec ruby app.rb
+# Acesse: http://localhost:4567
+```
+
+> **Perfis:** `admin` — acesso total | `operator` — consultas, movimentações e pedidos
 
 ---
 
-### 5. Sistema-de-Irrigacao-Inteligente-com-Blynker  
-**Descrição**: Sistema de irrigação inteligente que utiliza sensores para medir a umidade do solo e acionar o sistema de irrigação automaticamente. Inclui integração com a plataforma Blynk para monitoramento e controle remoto via aplicativo.  
-**Tecnologias Utilizadas**: C++, Blynk  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/Sistema-de-Irriga-o-Inteligente-com-Blynker.git)  
+### 2. 🛠️ RB-GerenciadorEstoque — Sistema Desktop Ruby
+
+[![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![FXRuby](https://img.shields.io/badge/FXRuby-6DB33F?style=flat-square&logo=ruby&logoColor=white)](https://www.fxruby.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+
+Sistema **desktop** de gerenciamento de estoque com interface gráfica nativa construída em **FXRuby (FOX Toolkit)**. Permite cadastro, edição e exclusão de produtos, exportação para CSV e geração de **gráficos interativos** por categoria via Gruff — tudo com banco de dados local SQLite, sem servidor externo.
+
+**Funcionalidades:**
+- Cadastro, edição e exclusão individual ou em lote de produtos
+- Exportação para CSV
+- Gráficos interativos de quantidade e valor por categoria (Gruff)
+- Banco de dados local embarcado (SQLite)
+
+**Tecnologias:** Ruby · FXRuby · SQLite · Gruff · CSV
+
+**Como executar:**
+```bash
+git clone https://github.com/VICTORGG04/RB-GerenciadorEstoque.git
+cd RB-GerenciadorEstoque
+bundle install
+ruby app.rb
+```
+
+> Linux: instale as dependências gráficas antes: `sudo apt install libfox-1.6-dev`
+
+**Capturas de Tela:**
+
+| Tela de Login | Dashboard — Dados |
+|---|---|
+| ![Login](https://raw.githubusercontent.com/VICTORGG04/RB-GerenciadorEstoque/master/Projeto-Imagens-Pronto/Captura-de-tela-Login.png) | ![Dados](https://raw.githubusercontent.com/VICTORGG04/RB-GerenciadorEstoque/master/Projeto-Imagens-Pronto/Captura-de-tela-Dados.png) |
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/RB-GerenciadorEstoque)
 
 ---
 
-### 6. Monitoramento-de-Casa-IoT  
-**Descrição**: Projeto de automação residencial IoT com monitoramento de sensores para maior segurança e praticidade.  
-**Tecnologias Utilizadas**: C++, IoT  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/Monitoramento-de-Casa-IoT)  
+### 3. 🏢 Sistema ERP Elite — Gerenciador de Estoque Java
+
+[![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![JavaFX](https://img.shields.io/badge/JavaFX-26-0078D4?style=flat-square&logo=java&logoColor=white)](https://openjfx.io/)
+
+Aplicação desktop desenvolvida em **Java 17+ com JavaFX**, seguindo arquitetura em camadas (Model / Repository / Service / UI) e princípios de **POO**. Persiste dados localmente em JSON (sem banco de dados externo), com interface estilizada em CSS.
+
+**Funcionalidades:**
+- Cadastro, listagem e remoção de produtos
+- Busca dinâmica em tempo real
+- Dashboard com métricas e alertas de estoque baixo
+- Cálculo automático do valor total em estoque
+- Persistência offline em `produtos.json`
+
+**Arquitetura:**
+```
+src/
+├── model/       → Entidades (Produto)
+├── repository/  → Acesso a dados (JSON via Gson)
+├── service/     → Regras de negócio
+└── ui/          → Interface JavaFX + CSS
+```
+
+**Tecnologias:** Java 17+ · JavaFX · Gson 2.10.1 · CSS
+
+**Como executar:**
+```bash
+# Via script (Linux)
+chmod +x run.sh && ./run.sh
+
+# Via terminal (ajuste o caminho do JavaFX SDK)
+javac --module-path /caminho/javafx-sdk/lib --add-modules javafx.controls \
+      -cp gson-2.10.1.jar -d bin src/**/*.java
+
+java --module-path /caminho/javafx-sdk/lib --add-modules javafx.controls \
+     -cp "bin:gson-2.10.1.jar" ui.Main
+```
+
+> Acesso inicial — Senha padrão: `admin123`
 
 ---
 
-### 7. Projeto-de-Monitoramento-de-Bomba-D-agua-CV  
-**Descrição**: Sistema de monitoramento de bomba d’água com controle e análise em tempo real, aumentando a eficiência no uso de recursos hídricos.  
-**Tecnologias Utilizadas**: C++, IoT  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/Projeto-de-Monitoramento-de-Bomba-D-agua-CV)  
+### 4. 🌸 Ruiva da Shopee — Loja Online com Sinatra
+
+[![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
+[![Google Sheets](https://img.shields.io/badge/Google%20Sheets-API-34A853?style=flat-square&logo=google-sheets&logoColor=white)](https://developers.google.com/sheets/api)
+
+Loja online e portfólio de serviços de tranças, desenvolvida em **Ruby + Sinatra** e integrada ao **Google Sheets** como fonte de dados dinâmica — produtos, links e contatos são atualizados na planilha sem necessidade de redeploy. Interface responsiva com **modo claro/escuro** e layout mobile-first.
+
+**Funcionalidades:**
+- Produtos carregados dinamicamente via Google Sheets com botão de compra
+- Seção de serviços de tranças com agendamento
+- Links úteis e contatos atualizados pela planilha
+- Modo claro/escuro com persistência via localStorage
+- Layout responsivo e mobile-first com animações suaves
+
+**Tecnologias:** Ruby · Sinatra · Google Sheets API · ERB · HTML5/CSS3 · JavaScript
+
+**Como executar:**
+```bash
+git clone https://github.com/VICTORGG04/RuivaDaShopee.git
+cd RuivaDaShopee
+bundle install
+# Coloque o credentials.json da conta de serviço na raiz do projeto
+bundle exec ruby app.rb
+# Acesse: http://localhost:4567
+```
+
+> ⚠️ Nunca versione o `credentials.json` — adicione-o ao `.gitignore`
 
 ---
 
-### 8. Projeto-IoT-Coleta-Inteligente-de-Lixo  
-**Descrição**: Sistema IoT para gerenciamento inteligente de resíduos, otimizando rotas de coleta e reduzindo custos operacionais.  
-**Tecnologias Utilizadas**: C++, IoT  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/Projeto-IoT-Coleta-Inteligente-de-Lixo)  
+### 5. 🤖 BotChatWhatsAppPizzaria — Bot de Atendimento
+
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+
+Bot de atendimento automatizado para WhatsApp voltado a uma pizzaria, com fluxo de conversa para receber pedidos, responder dúvidas e interagir com clientes de forma automatizada.
+
+**Tecnologias:** Python
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/BotChatWhatsAppPizzaria)
 
 ---
 
-### 9. RB-GerenciadorEstoque  
-**Descrição**: Sistema desktop de gerenciamento de estoque desenvolvido em Ruby com FXRuby, permitindo cadastro, edição, exclusão e exportação de produtos, além de gráficos interativos para análise de categorias.  
-**Tecnologias Utilizadas**: Ruby, FXRuby, SQLite, CSV, Gruff  
-**Repositório**: [Ver Projeto no GitHub](https://github.com/VICTORGG04/RB-GerenciadorEstoque)  
+### 6. 🏥 Sistema de Monitoramento de Vitais
+
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+
+Sistema de monitoramento contínuo e remoto de sinais vitais, projetado para ambientes hospitalares, clínicas ou uso domiciliar. Foco em soluções de **baixo custo e alta eficiência** para o setor da saúde.
+
+**Tecnologias:** C++, HTML
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Sistema-de-Monitoramento-Vitais)
 
 ---
 
-## 🌐 Conecte-se Comigo!  
-- **LinkedIn**: [Victor Marcial](https://www.linkedin.com/in/victor-marcial-7ab310373?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)  
-- **Email**: Victor.marcial.124@ufrn.edu.br  
+### 7. 💧 Sistema de Irrigação Inteligente com Blynk
+
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+[![Blynk](https://img.shields.io/badge/Blynk-IoT-23C48E?style=flat-square)](https://blynk.io/)
+
+Sistema de irrigação automatizada com sensores de umidade do solo. Aciona a irrigação de forma autônoma e permite **monitoramento e controle remoto** via aplicativo Blynk.
+
+**Tecnologias:** C++, Blynk
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Sistema-de-Irriga-o-Inteligente-com-Blynker)
+
+---
+
+### 8. 🏠 Monitoramento de Casa IoT
+
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+
+Projeto de **automação residencial** com monitoramento de sensores para maior segurança e praticidade no ambiente doméstico.
+
+**Tecnologias:** C++, IoT
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Monitoramento-de-Casa-IoT)
+
+---
+
+### 9. 🚰 Monitoramento de Bomba D'água
+
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+
+Sistema de monitoramento de bomba d'água com controle e análise em tempo real, aumentando a eficiência no uso de recursos hídricos.
+
+**Tecnologias:** C++, IoT
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Projeto-de-Monitoramento-de-Bomba-D-agua-CV)
+
+---
+
+### 10. ♻️ Coleta Inteligente de Lixo IoT
+
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+
+Sistema IoT para gerenciamento inteligente de resíduos, com otimização de rotas de coleta e redução de custos operacionais.
+
+**Tecnologias:** C++, IoT
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Projeto-IoT-Coleta-Inteligente-de-Lixo)
+
+---
+
+### 11. 🌡️ Sensor BMP-180
+
+[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
+
+Projeto de integração com o sensor BMP-180 para coleta e processamento de dados de **pressão atmosférica e temperatura**, voltado a sistemas embarcados e IoT.
+
+**Tecnologias:** C++
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/PROJECT-SENSOR-BMP-180)
+
+---
+
+### 12. 🧩 Campo Minado — Versão Terminal
+
+[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
+
+Implementação do clássico Campo Minado em **linguagem C** para terminal, com uma mecânica original: as **bandeiras estão separadas das minas**, exigindo que o jogador identifique ambas de forma independente — aumentando a complexidade estratégica.
+
+**Destaques:**
+- Objetivo inédito: vencer exige encontrar todas as bandeiras (separadas das minas)
+- Interface de terminal leve e portável
+- Código modular com separação entre lógica e interface
+
+**Tecnologias:** C (GCC/Clang)
+
+**Como compilar e executar:**
+```bash
+git clone https://github.com/VICTORGG04/CAMPO_MINADO.git
+cd CAMPO_MINADO
+
+# Compilar
+gcc src/main.c src/game_logic.c -o campo_minado
+
+# Executar
+./campo_minado
+```
+
+**Estrutura:**
+```
+CampoMinadoTerminal/
+├── src/
+│   ├── main.c         # Loop principal do jogo
+│   ├── game_logic.c   # Lógica do tabuleiro, minas e bandeiras
+│   └── game_logic.h   # Declarações e structs
+├── Makefile
+└── LICENSE
+```
+
+> Desenvolvido em colaboração com Victor Guilherme Costa Firmino e Victor Medeiros Maia Barbosa, como atividade prática do curso Técnico de IoT — UFRN.
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/CAMPO_MINADO)
+
+---
+
+## 🌐 Contato
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Marcial-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-marcial-7ab310373)
+[![Email](https://img.shields.io/badge/Email-Victor.marcial.124@ufrn.edu.br-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Victor.marcial.124@ufrn.edu.br)
+[![GitHub](https://img.shields.io/badge/GitHub-VICTORGG04-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VICTORGG04)
+
+</div>
