@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou Victor Marcial
 
-### Desenvolvedor apaixonado por transformar ideias em soluções de software funcionais e eficientes
+### Desenvolvedor focado em IoT, aplicações Web, automação, sistemas desktop e integrações
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Marcial-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-marcial-7ab310373)
 [![Email](https://img.shields.io/badge/Email-Victor.marcial.124@ufrn.edu.br-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Victor.marcial.124@ufrn.edu.br)
@@ -26,11 +26,15 @@ Sou estudante do curso **Técnico de Internet das Coisas** na **Universidade Fed
 |---|---|
 | ![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white) | Algoritmos, sistemas embarcados, IoT e jogos de terminal |
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | Automação, bots e backends com Flask |
-| ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) | Sistemas desktop (FXRuby) e web (Sinatra) |
+| ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white) | Sistemas Web, automação, launchers, backends locais e aplicações desktop |
 | ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) | Aplicações robustas e escaláveis |
 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) | Aplicações desktop com JavaFX |
 | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) | Banco de dados local embarcado |
 | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) | Banco de dados relacional em projetos web |
+| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | Estruturação de interfaces Web |
+| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | Interfaces responsivas e temas visuais |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Interatividade no frontend |
+| ![Discord](https://img.shields.io/badge/Discord%20API-5865F2?style=flat-square&logo=discord&logoColor=white) | Bots, automações e integração com comunidades |
 | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | Controle de versão e colaboração |
 
 </div>
@@ -41,7 +45,106 @@ Sou estudante do curso **Técnico de Internet das Coisas** na **Universidade Fed
 
 ---
 
-### 1. 🗄️ GerenciadorClaude — ERP Web de Estoque
+### 1. 🎮 RubyMC Launcher — Launcher Web para Minecraft
+
+[![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![Minecraft](https://img.shields.io/badge/Minecraft-Java%20Edition-62B47A?style=flat-square&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
+[![Discord](https://img.shields.io/badge/Discord-Bot%20%2B%20API-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/developers/docs/intro)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+
+**Launcher próprio para Minecraft Java Edition**, desenvolvido em **Ruby**, com interface Web local, tema visual **RubyMC Neon**, suporte a modpacks, servidor da comunidade, integração com Discord Bot e automação por comando único.
+
+O projeto começou como um launcher clássico de terminal e evoluiu para uma aplicação completa com painel Web, backend Ruby, Display interno de logs e integração real com Discord.
+
+**Funcionalidades principais:**
+
+| Módulo | Descrição |
+|---|---|
+| 🌐 Launcher Web | Painel local em `http://127.0.0.1:4567` com CSS, abas e visual RubyMC Neon |
+| 🖥️ Launcher Clássico | Fluxo tradicional em terminal para iniciar o Minecraft |
+| 📦 Modpacks | Importação de arquivos `.mrpack` e `.zip` diretamente pela aba Modpacks |
+| 🌍 Servidor | Configuração e teste de servidor Minecraft local, LAN ou público |
+| 🤖 Discord Bot | Validação de bot, servidor, canais, cargos e envio de teste para canal de logs |
+| 📟 Display Interno | Logs em tempo real de testes, ações, erros e respostas do backend |
+| ⚡ Comando Único | Script `./rubymc` para iniciar, parar, reiniciar, testar e organizar o projeto |
+| 🧹 Organização | Scripts para organização da raiz, documentação e estrutura modular |
+
+**Tecnologias:** Ruby · WEBrick · HTTParty · RubyZip · YAML · HTML5 · CSS3 · JavaScript · Discord API · Minecraft Java
+
+**Estrutura principal:**
+
+```text
+RubyMC-Launcher/
+├── launcher.rb                 # Launcher clássico em terminal
+├── launcher_gui.rb             # Entrada do launcher Web
+├── rubymc                      # Comando único do projeto
+├── Gemfile                     # Dependências Ruby
+├── config/
+│   └── settings.example.yml    # Exemplo de configuração segura
+├── lib/
+│   ├── web_launcher_app.rb     # Backend Web local
+│   ├── discord_config.rb       # Validação de canais/cargos Discord
+│   ├── discord_bot_service.rb  # Integração com Discord API
+│   ├── modpack_manager.rb      # Gerenciamento de modpacks
+│   └── community_server.rb     # Servidor da comunidade
+├── web/
+│   ├── index.html
+│   └── assets/
+│       ├── css/launcher.css
+│       ├── js/launcher.js
+│       └── img/
+├── scripts/
+└── docs/
+```
+
+**Como executar:**
+
+```bash
+git clone https://github.com/VICTORGG04/RubyMC-Launcher.git
+cd RubyMC-Launcher
+
+bundle install
+
+# iniciar launcher web
+./rubymc
+
+# ou reiniciar
+./rubymc restart
+
+# acessar no navegador
+# http://127.0.0.1:4567
+```
+
+**Comandos disponíveis:**
+
+```bash
+./rubymc start      # inicia o launcher Web
+./rubymc stop       # para o launcher Web
+./rubymc restart    # reinicia o launcher Web
+./rubymc status     # mostra status, PID e porta
+./rubymc logs       # acompanha logs
+./rubymc test       # roda testes básicos
+./rubymc classic    # abre o launcher clássico
+./rubymc organize   # organiza a estrutura do projeto
+```
+
+**Destaques técnicos:**
+
+- Backend Web local com Ruby + WEBrick
+- Frontend com HTML, CSS e JavaScript puro
+- Comunicação entre botões da interface e backend Ruby
+- Validação real de bot Discord via API
+- Leitura de configurações por YAML
+- Proteção contra vazamento de token usando `settings.example.yml`
+- Display interno para depuração e acompanhamento
+- Importação de modpacks pelo navegador
+- Organização de projeto com `bin/`, `config/`, `docs/`, `lib/`, `scripts/`, `test/` e `web/`
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/RubyMC-Launcher)
+
+### 2. 🗄️ GerenciadorClaude — ERP Web de Estoque
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
@@ -144,7 +247,7 @@ GerenciadorERP-Android/
 
 ---
 
-### 2. 🛠️ RB-GerenciadorEstoque — Sistema Desktop Ruby
+### 3. 🛠️ RB-GerenciadorEstoque — Sistema Desktop Ruby
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![FXRuby](https://img.shields.io/badge/FXRuby-6DB33F?style=flat-square&logo=ruby&logoColor=white)](https://www.fxruby.org/)
@@ -180,7 +283,7 @@ ruby app.rb
 
 ---
 
-### 3. 🏢 Sistema ERP Elite — Gerenciador de Estoque Java
+### 4. 🏢 Sistema ERP Elite — Gerenciador de Estoque Java
 
 [![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![JavaFX](https://img.shields.io/badge/JavaFX-26-0078D4?style=flat-square&logo=java&logoColor=white)](https://openjfx.io/)
@@ -222,7 +325,7 @@ java --module-path /caminho/javafx-sdk/lib --add-modules javafx.controls \
 
 ---
 
-### 4. 🌸 Ruiva da Shopee — Loja Online com Sinatra
+### 5. 🌸 Ruiva da Shopee — Loja Online com Sinatra
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
@@ -253,7 +356,7 @@ bundle exec ruby app.rb
 
 ---
 
-### 5. 🤖 BotChatWhatsAppPizzaria — Bot de Atendimento
+### 6. 🤖 BotChatWhatsAppPizzaria — Bot de Atendimento
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 
@@ -265,7 +368,7 @@ Bot de atendimento automatizado para WhatsApp voltado a uma pizzaria, com fluxo 
 
 ---
 
-### 6. 🏥 Sistema de Monitoramento de Vitais
+### 7. 🏥 Sistema de Monitoramento de Vitais
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -277,7 +380,7 @@ Sistema de monitoramento contínuo e remoto de sinais vitais, projetado para amb
 
 ---
 
-### 7. 💧 Sistema de Irrigação Inteligente com Blynk
+### 8. 💧 Sistema de Irrigação Inteligente com Blynk
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 [![Blynk](https://img.shields.io/badge/Blynk-IoT-23C48E?style=flat-square)](https://blynk.io/)
@@ -290,7 +393,7 @@ Sistema de irrigação automatizada com sensores de umidade do solo. Aciona a ir
 
 ---
 
-### 8. 🏠 Monitoramento de Casa IoT
+### 9. 🏠 Monitoramento de Casa IoT
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -302,7 +405,7 @@ Projeto de **automação residencial** com monitoramento de sensores para maior 
 
 ---
 
-### 9. 🚰 Monitoramento de Bomba D'água
+### 10. 🚰 Monitoramento de Bomba D'água
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -314,7 +417,7 @@ Sistema de monitoramento de bomba d'água com controle e análise em tempo real,
 
 ---
 
-### 10. ♻️ Coleta Inteligente de Lixo IoT
+### 11. ♻️ Coleta Inteligente de Lixo IoT
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -326,7 +429,7 @@ Sistema IoT para gerenciamento inteligente de resíduos, com otimização de rot
 
 ---
 
-### 11. 🌡️ Sensor BMP-180
+### 12. 🌡️ Sensor BMP-180
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -338,7 +441,7 @@ Projeto de integração com o sensor BMP-180 para coleta e processamento de dado
 
 ---
 
-### 12. 🧩 Campo Minado — Versão Terminal
+### 13. 🧩 Campo Minado — Versão Terminal
 
 [![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 
