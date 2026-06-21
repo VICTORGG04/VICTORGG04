@@ -144,7 +144,7 @@ bundle install
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/RubyMC-Launcher)
 
-### 2. 🗄️ GerenciadorClaude — ERP Web de Estoque
+### 2. 🗄️ GerenciadorERP — Sistema Web ERP de Estoque
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
@@ -165,31 +165,40 @@ bundle install
 | 💾 Backups | Geração e download de backups do banco |
 | 👤 Usuários | Gerenciamento de usuários (somente Administrador) |
 | 📱 Mobile | App Android (APK WebView) + iPhone (PWA via Safari) |
+| 💳 Pagamentos | Integração com Stripe e licenciamento por planos (Free, Mensal, Semestral, Anual) |
+| 🏦 Disputas | Rastreamento de contestações Stripe na aba "Contestações" do Google Sheets |
+| 📋 Planilhas | Google Sheets como fonte de licenças e contestações |
 
-**Tecnologias:** Ruby 3.2.3 · Sinatra 4.x · Puma · PostgreSQL · BCrypt · Roo/Rubyzip · Nokogiri · Rack Protection
+**v2.0.4 — Novidades:**
+- 🔗 **Conexão por IP direto**: servidor agora aceita conexões via IP local (não só por hostname) — essencial para o app Android na rede Wi-Fi
+- 📱 **APK Android corrigido**: porta padrão alterada de 4567 para 4568
+- 🏦 **Stripe Disputes**: rastreamento automático de contestações no Google Sheets
+
+**Tecnologias:** Ruby 3.2.3 · Sinatra 4.x · Puma · PostgreSQL · BCrypt · Roo/Rubyzip · Nokogiri · Rack Protection · Stripe API · Google Sheets API
 
 **Estrutura:**
 ```
-GerenciadorClaude/
+GerenciadorERP/
 ├── app.rb              # Ponto de entrada
 ├── models/             # User, Category, Product, Movement, Order
-├── controllers/        # Auth, Dashboard, Products, Orders, Reports...
-├── views/              # ERB templates (layout, login, dashboard...)
+├── controllers/        # Auth, Dashboard, Products, Orders, Reports, License
+├── services/           # License, Email, Inventory, Backups, Stripe
+├── views/              # ERB templates
 └── public/style.css    # Estilos globais
 ```
 
 **Como executar:**
 ```bash
-git clone https://github.com/VICTORGG04/GerenciadorClaude.git
-cd GerenciadorClaude
+git clone https://github.com/VICTORGG04/GerenciadorERP.git
+cd GerenciadorERP
 bundle install
 bundle exec ruby app.rb
-# Acesse: http://localhost:4567
+# Acesse: http://localhost:4568
 ```
 
 > **Perfis:** `admin` — acesso total | `operator` — consultas, movimentações e pedidos
 
-#### 📱 GerenciadorERP — App Android (Companion App)
+#### 📱 GerenciadorERP — App Android (Companion)
 
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.3.20-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
 [![Android](https://img.shields.io/badge/Android-SDK%2035-3DDC84?style=flat-square&logo=android&logoColor=white)](https://developer.android.com/)
@@ -200,7 +209,7 @@ APK Android que conecta ao servidor Ruby/Sinatra via **Wi-Fi local**, exibindo o
 ```
 [Celular Android]  ←── Wi-Fi ───→  [PC da empresa]
   APK (WebView)                    Ruby + Sinatra + PostgreSQL
-                                   porta: 4567
+  porta: qualquer                  porta: 4568
 ```
 
 **Fluxo de uso:**
@@ -241,9 +250,12 @@ GerenciadorERP-Android/
 
 | Dashboard — Produtos | Pedidos de Venda | Relatórios |
 |:---:|:---:|:---:|
-| ![Dashboard](https://raw.githubusercontent.com/VICTORGG04/GerenciadorClaude/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_dashboard.png) | ![Pedidos](https://raw.githubusercontent.com/VICTORGG04/GerenciadorClaude/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_pedidos.png) | ![Relatórios](https://raw.githubusercontent.com/VICTORGG04/GerenciadorClaude/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_relatorios.png) |
+| ![Dashboard](https://raw.githubusercontent.com/VICTORGG04/GerenciadorERPAndroide/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_dashboard.png) | ![Pedidos](https://raw.githubusercontent.com/VICTORGG04/GerenciadorERPAndroide/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_pedidos.png) | ![Relatórios](https://raw.githubusercontent.com/VICTORGG04/GerenciadorERPAndroide/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_relatorios.png) |
 
 > ℹ️ O celular e o PC devem estar conectados ao **mesmo Wi-Fi**. Para trocar o servidor: Menu (⋮) → Trocar Servidor.
+
+🔗 [Ver Repositório Principal](https://github.com/VICTORGG04/GerenciadorERP)
+🔗 [Ver Repositório Android](https://github.com/VICTORGG04/GerenciadorERPAndroide)
 
 ---
 
