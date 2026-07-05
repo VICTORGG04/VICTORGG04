@@ -169,10 +169,12 @@ bundle install
 | 🏦 Disputas | Rastreamento de contestações Stripe na aba "Contestações" do Google Sheets |
 | 📋 Planilhas | Google Sheets como fonte de licenças e contestações |
 
-**v2.0.4 — Novidades:**
-- 🔗 **Conexão por IP direto**: servidor agora aceita conexões via IP local (não só por hostname) — essencial para o app Android na rede Wi-Fi
+**v2.1.0 — Novidades:**
+- 👤 **Cadastro de usuários**: página `/register` com auto-login e sincronização com Google Sheets (aba Cadastros)
+- 💳 **SMTP configurado**: emails de licença enviados automaticamente após pagamento via Stripe
+- 🔓 **Planos Platinum/Enterprise**: sem limite de usuários (`unlimited_users`)
+- 🔗 **Conexão por IP direto**: servidor aceita conexões via IP local (não só por hostname)
 - 📱 **APK Android corrigido**: porta padrão alterada de 4567 para 4568
-- 🏦 **Stripe Disputes**: rastreamento automático de contestações no Google Sheets
 
 **Tecnologias:** Ruby 3.2.3 · Sinatra 4.x · Puma · PostgreSQL · BCrypt · Roo/Rubyzip · Nokogiri · Rack Protection · Stripe API · Google Sheets API
 
@@ -244,14 +246,6 @@ GerenciadorERP-Android/
 ./gradlew installDebug
 ```
 
-**📸 Simulação em Tablet — Android 14 (API 34 · x86_64)**
-
-> Testado no emulador **Medium Tablet** via Android Studio.
-
-| Dashboard — Produtos | Pedidos de Venda | Relatórios |
-|:---:|:---:|:---:|
-| ![Dashboard](https://raw.githubusercontent.com/VICTORGG04/GerenciadorERPAndroide/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_dashboard.png) | ![Pedidos](https://raw.githubusercontent.com/VICTORGG04/GerenciadorERPAndroide/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_pedidos.png) | ![Relatórios](https://raw.githubusercontent.com/VICTORGG04/GerenciadorERPAndroide/master/GerenciadorERP-Android/docs/screenshots/simulacao_tablet_relatorios.png) |
-
 > ℹ️ O celular e o PC devem estar conectados ao **mesmo Wi-Fi**. Para trocar o servidor: Menu (⋮) → Trocar Servidor.
 
 🔗 [Ver Repositório Principal](https://github.com/VICTORGG04/GerenciadorERP)
@@ -285,11 +279,6 @@ ruby app.rb
 
 > Linux: instale as dependências gráficas antes: `sudo apt install libfox-1.6-dev`
 
-**Capturas de Tela:**
-
-| Tela de Login | Dashboard — Dados |
-|---|---|
-| ![Login](https://raw.githubusercontent.com/VICTORGG04/RB-GerenciadorEstoque/master/Projeto-Imagens-Pronto/Captura-de-tela-Login.png) | ![Dados](https://raw.githubusercontent.com/VICTORGG04/RB-GerenciadorEstoque/master/Projeto-Imagens-Pronto/Captura-de-tela-Dados.png) |
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/RB-GerenciadorEstoque)
 
