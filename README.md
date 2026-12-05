@@ -286,36 +286,7 @@ cd GerenciadorERP-Android
 >
 > 🔗 [App Android (Kotlin)](https://github.com/VICTORGG04/GerenciadorERPAndroide)
 
-#### 3. 🛠️ RB-GerenciadorEstoque — Gestão de Estoque Ruby (Web)
-
-[![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
-[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/VICTORGG04/RB-GerenciadorEstoque/blob/master/LICENSE)
-
-App **web** de gestão de estoque em **Ruby + Sinatra + Puma + SQLite**, com **Google Sheets** sincronizado, autenticação e gráficos. Porta **4567**.
-
-**Funcionalidades:** cadastro, edição, exclusão individual/em lote; exportação **CSV**; exportação/atualização **Google Sheets**; gráficos por categoria (quantidade/valor); autenticação (BCrypt); `estoque.db` local.
-
-**Tecnologias:** Sinatra · Puma · SQLite3 · BCrypt · Nokogiri · CSV · Roo · roo-xls · google-api-client · Google Sheets API
-
-**Como executar:**
-
-```bash
-git clone https://github.com/VICTORGG04/RB-GerenciadorEstoque.git   # branch master
-cd RB-GerenciadorEstoque
-bundle install
-ruby app.rb          # http://localhost:4567
-```
-
-> Google Sheets: `credentials.json` (service account) na raiz; **nunca versione**.
-> ℹ️ Conflito no repositório: `README` diz **FXRuby/desktop**, mas `Gemfile` + `app.rb` são **Sinatra web**. O código é a fonte verdadeira.
->
-> Utilitários: `cria_usuario.rb`, `gera_hash.rb`, `migracao_relatorios.rb`.
-
-🔗 [Ver Repositório](https://github.com/VICTORGG04/RB-GerenciadorEstoque)
-
-#### 4. 🏢 Sistema ERP Elite — Gerenciador de Estoque Java
+#### 3. 🏢 Sistema ERP Elite — Gerenciador de Estoque Java
 
 [![Java](https://img.shields.io/badge/Java-17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![JavaFX](https://img.shields.io/badge/JavaFX-0078D4?style=flat-square&logo=openjfx&logoColor=white)](https://openjfx.io/)
@@ -344,7 +315,7 @@ mvn javafx:run                  # ou via Maven
 
 ### 🤖 Automação, Bots & Integrações
 
-#### 5. 🌸 Ruiva da Shopee — Loja Online com Sinatra
+#### 4. 🌸 Ruiva da Shopee — Loja Online com Sinatra
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
 [![Sinatra](https://img.shields.io/badge/Sinatra-~%3E%204.0-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
@@ -370,7 +341,7 @@ ruby sync.rb                 # sincronizar planilha → drive_db.json (opcional)
 > ⚠️ Nunca versione `config/service_account.json`.
 > ℹ️ `credentials.json` (docs antigas) → **`config/service_account.json`**. Repositório público `RuivaDaShopee` retorna 404; fonte real `SiteLojaShopee`.
 
-#### 6. 🤖 BotChatWhatsAppPizzaria — Bot de Atendimento
+#### 5. 🤖 BotChatWhatsAppPizzaria — Bot de Atendimento
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/VICTORGG04/BotChatWhatsAppPizzaria/blob/main/LICENSE)
@@ -389,17 +360,7 @@ ruby sync.rb                 # sincronizar planilha → drive_db.json (opcional)
 
 ### 📡 IoT & Sistemas Embarcados
 
-#### 7. 🏥 Sistema de Monitoramento de Vitais
-
-[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-
-Sistema de monitoramento contínuo e remoto de sinais vitais, projetado para ambientes hospitalares, clínicas ou uso domiciliar. Foco em **baixo custo e alta eficiência** para o setor da saúde.
-
-**Tecnologias:** C++, HTML
-
-> ⚠️ **Link a verificar**: `VICTORGG04/Sistema-de-Monitoramento-Vitais` não foi encontrado publicamente (404).
-
-#### 8. 💧 Sistema de Irrigação Inteligente com Blynk
+#### 6. 💧 Sistema de Irrigação Inteligente com Blynk
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 [![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)](https://www.espressif.com/)
@@ -411,7 +372,7 @@ Irrigação automatizada com sensores de umidade do solo em **ESP32**; acionamen
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/Sistema-de-Irriga-o-Inteligente-com-Blynker)
 
-#### 9. 🏠 Monitoramento de Casa IoT
+#### 7. 🏠 Monitoramento de Casa IoT
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -419,7 +380,7 @@ Irrigação automatizada com sensores de umidade do solo em **ESP32**; acionamen
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/Monitoramento-de-Casa-IoT)
 
-#### 10. 🚰 Monitoramento de Bomba D'água
+#### 8. 🚰 Monitoramento de Bomba D'água
 
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 
@@ -427,32 +388,9 @@ Monitoramento de bomba d'água com controle e análise em tempo real, aumentando
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/Projeto-de-Monitoramento-de-Bomba-D-agua-CV)
 
-#### 11. ♻️ Coleta Inteligente de Lixo IoT
-
-[![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
-
-Sistema IoT para gerenciamento inteligente de resíduos, com otimização de rotas de coleta e redução de custos operacionais. **C++ · IoT.**
-
-🔗 [Ver Repositório](https://github.com/VICTORGG04/Projeto-IoT-Coleta-Inteligente-de-Lixo)
-
-#### 12. 🌡️ Sensor BMP-180 (Arduino/ESP32)
-
-[![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)](https://www.arduino.cc/)
-[![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)](https://www.espressif.com/)
-
-Projeto **Arduino (`.ino`)** com **ESP32** (ou compatível com **Adafruit BMP085**) + sensor **BMP180** (ou BMP085): coleta **temperatura, pressão (Pa)** e **altitude** aproximada; **6 LEDs** indicadores de faixas; **buzzer** com limite + **potenciômetro**; **saída serial**; operação autônoma offline.
-
-**Variante `projeto-bmp180-BROKER.ino`:** **Wi-Fi + Adafruit IO MQTT** (publica leituras no broker).
-
-**Bibliotecas:** `Wire`, `Adafruit_BMP085`, `Adafruit_MQTT`. **Licença GPL-3.0.**
-
-🔗 [Ver Repositório](https://github.com/VICTORGG04/PROJECT-SENSOR-BMP-180)
-
----
-
 ### 🎮 Jogos
 
-#### 13. 🧩 Campo Minado — Versão Terminal
+#### 9. 🧩 Campo Minado — Versão Terminal
 
 [![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg?style=flat-square)](https://github.com/VICTORGG04/CAMPO_MINADO/blob/main/LICENSE)
@@ -485,7 +423,7 @@ gcc -Wall -o campo_minado PRINCIPAL.c FUNCOES.c
 
 ---
 
-#### 14. 🔥 Golden Ring of Flames
+#### 10. 🔥 Golden Ring of Flames
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/API/Canvas_API)
