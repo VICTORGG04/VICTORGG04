@@ -78,7 +78,6 @@ O projeto começou como um launcher clássico de terminal e evoluiu para uma apl
 ```text
 RubyMC-Launcher/
 ├── launcher.rb                 # Launcher clássico em terminal
-├── launcher_gui.rb             # Entrada do launcher Web
 ├── rubymc                      # Comando único do projeto
 ├── Gemfile                     # Dependências Ruby
 ├── config/
@@ -253,31 +252,28 @@ GerenciadorERP-Android/
 
 ---
 
-### 3. 🛠️ RB-GerenciadorEstoque — Sistema Desktop Ruby
+### 3. 🛠️ RB-GerenciadorEstoque — Gestão de Estoque Ruby (Web)
 
 [![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![FXRuby](https://img.shields.io/badge/FXRuby-6DB33F?style=flat-square&logo=ruby&logoColor=white)](https://www.fxruby.org/)
+[![Sinatra](https://img.shields.io/badge/Sinatra-black?style=flat-square&logo=ruby&logoColor=white)](http://sinatrarb.com/)
 [![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
-Sistema **desktop** de gerenciamento de estoque com interface gráfica nativa construída em **FXRuby (FOX Toolkit)**. Permite cadastro, edição e exclusão de produtos, exportação para CSV e geração de **gráficos interativos** por categoria via Gruff — tudo com banco de dados local SQLite, sem servidor externo.
+App **web** de gestão de estoque em **Ruby + Sinatra + Puma + SQLite**, com **Google Sheets** sincronizado, autenticação e gráficos. Porta **4567**.
 
-**Funcionalidades:**
-- Cadastro, edição e exclusão individual ou em lote de produtos
-- Exportação para CSV
-- Gráficos interativos de quantidade e valor por categoria (Gruff)
-- Banco de dados local embarcado (SQLite)
+**Funcionalidades:** cadastro, edição, exclusão individual/em lote; exportação **CSV**; exportação/atualização **Google Sheets**; gráficos por categoria (quantidade/valor); `estoque.db` local; `cria_usuario.rb`, `gera_hash.rb`, `migracao_relatorios.rb`.
 
-**Tecnologias:** Ruby · FXRuby · SQLite · Gruff · CSV
+**Tecnologias:** Sinatra · Puma · SQLite3 · BCrypt · Nokogiri · CSV · Roo · roo-xls · google-api-client · Google Sheets API
 
 **Como executar:**
 ```bash
-git clone https://github.com/VICTORGG04/RB-GerenciadorEstoque.git
+git clone https://github.com/VICTORGG04/RB-GerenciadorEstoque.git   # branch master
 cd RB-GerenciadorEstoque
 bundle install
-ruby app.rb
+ruby app.rb          # http://localhost:4567
 ```
 
-> Linux: instale as dependências gráficas antes: `sudo apt install libfox-1.6-dev`
+> Google Sheets: `credentials.json` (service account); **nunca versione**.
+> ℹ️ Conflito no repositório: `README` diz **FXRuby/desktop**, mas `Gemfile` + `app.rb` são **Sinatra web**. O código é a fonte verdadeira.
 
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/RB-GerenciadorEstoque)
@@ -481,6 +477,37 @@ CampoMinadoTerminal/
 > Desenvolvido em colaboração com Victor Guilherme Costa Firmino e Victor Medeiros Maia Barbosa, como atividade prática do curso Técnico de IoT — UFRN.
 
 🔗 [Ver Repositório](https://github.com/VICTORGG04/CAMPO_MINADO)
+
+---
+
+### 14. 🔥 Golden Ring of Flames
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/API/Canvas_API)
+[![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://github.com/VICTORGG04/Golden_Ring_of_Flames/blob/main/LICENSE)
+
+**Dungeon crawler top-down 100% procedural** em **TypeScript + Canvas 2D**, **sem imagens/sprites externos e sem motor de jogo**; rendering via Canvas, armas/projéteis procedurais, taverna + dungeon infinita, combate, esquiva, loot, XP, relíquias, missões, salas especiais, **áudio sintetizado (Web Audio API)**, hit-stop, pausa, diálogos, `localStorage`. **Servidor Ruby aninhado** (`server-dev`/`server-prod`, WEBrick + PostgreSQL, Docker/Fly/Render) opcional. **v0.2.0.**
+
+**Estrutura (raiz do repo):** `package.json`, `.gitignore`, `README`, `LICENSE`, `assets/raw/*`, `Golden_Ring_of_Flames/client/` (TS `module None`+`outFile`, `src/core|gameplay|render|app`, `dist/game.js`, `tests`, `tsconfig`) + `Golden_Ring_of_Flames/server-*`. 
+
+**Como executar / verificar:**
+```bash
+git clone https://github.com/VICTORGG04/Golden_Ring_of_Flames.git
+cd Golden_Ring_of_Flames
+
+npm run install:client     # ou cd Golden_Ring_of_Flames/client && npm install
+npm run check              # tsc -p client --noEmit
+npm run build              # gera Golden_Ring_of_Flames/client/dist/game.js
+npm test
+
+npm start                  # python3 -m http.server 8000 --directory Golden_Ring_of_Flames/client
+# abrir http://localhost:8000
+```
+
+**Controles:** WASD/setas mover · mouse mirar/disparar · Espaço/Shift esquiva · E interagir · I inventário · 1–9 itens · Esc pausa · M áudio.
+
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Golden_Ring_of_Flames)
 
 ---
 
