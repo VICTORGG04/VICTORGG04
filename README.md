@@ -7,7 +7,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Marcial-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-marcial-7ab310373)
 [![Email](https://img.shields.io/badge/Email-Victor.marcial.124@ufrn.edu.br-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Victor.marcial.124@ufrn.edu.br)
 [![GitHub](https://img.shields.io/badge/GitHub-VICTORGG04-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VICTORGG04)
-
+[![Lattes](https://img.shields.io/badge/Currículo%20Lattes-CNPq-003366?style=flat-square&logo=academia&logoColor=white)](https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=220A51182FF295E47F684B4301B79F51#)
 </div>
 
 ---
@@ -423,7 +423,7 @@ gcc -Wall -o campo_minado PRINCIPAL.c FUNCOES.c
 
 ---
 
-#### 10. 🔥 Golden Ring of Flames
+#### 10. 🔥 Golde Ring of Flames
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Canvas](https://img.shields.io/badge/Canvas_2D-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/API/Canvas_API)
@@ -451,7 +451,7 @@ npm start                  # python3 -m http.server 8000 --directory Golden_Ring
 
 **Controles:** WASD/setas mover · mouse mirar/disparar · Espaço/Shift esquiva · E interagir · I inventário · 1–9 itens · Esc pausa · M áudio.
 
-🔗 [Ver Repositório](https://github.com/VICTORGG04/Golden_Ring_of_Flames)
+🔗 [Ver Repositório](https://github.com/VICTORGG04/Golde_Ring_of_Flames.git)
 
 ---
 
@@ -462,5 +462,6 @@ npm start                  # python3 -m http.server 8000 --directory Golden_Ring
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Victor%20Marcial-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victor-marcial-7ab310373)
 [![Email](https://img.shields.io/badge/Email-Victor.marcial.124@ufrn.edu.br-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:Victor.marcial.124@ufrn.edu.br)
 [![GitHub](https://img.shields.io/badge/GitHub-VICTORGG04-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/VICTORGG04)
+[![Lattes](https://img.shields.io/badge/Currículo%20Lattes-CNPq-003366?style=flat-square&logo=academia&logoColor=white)](https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu?f_cod=220A51182FF295E47F684B4301B79F51#)
 
 </div>
